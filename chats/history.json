@@ -1,0 +1,10 @@
+[
+    {
+        "role": "user",
+        "content": "explain transformers simply"
+    },
+    {
+        "role": "assistant",
+        "content": "**What are Transformers?**\nTransformers are a type of artificial intelligence (AI) model used for natural language processing (NLP) tasks.\n\n**Key Components:**\n\n1. **Self-Attention Mechanism**: allows the model to weigh the importance of different words in a sentence relative to each other.\n2. **Encoder-Decoder Architecture**: consists of an encoder that processes input text and a decoder that generates output text.\n\n**How Transformers Work:**\n\n1. **Input Text**: the model receives input text, such as a sentence or paragraph.\n2. **Tokenization**: the text is broken down into individual words or tokens.\n3. **Encoding**: the encoder processes the tokens and generates a continuous representation of the input text.\n4. **Self-Attention**: the model applies self-attention to the encoded input, allowing it to focus on specific words or phrases.\n5. **Decoding**: the decoder generates output text based on the encoded input and self-attention weights.\n6. **Output Text**: the final output text is generated, such as a translation or summary.\n\n**Benefits:**\n\n* **Parallelization**: transformers can process input text in parallel, making them faster than traditional recurrent neural networks (RNNs).\n* **Improved Performance**: transformers have achieved state-of-the-art results in many NLP tasks, such as language translation and text classification."
+    }
+]
